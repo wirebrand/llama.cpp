@@ -30,4 +30,4 @@ if not exist "%MODEL%" (
     --port 8080 ^
     --no-webui ^
     -ngl 99 ^
-    -c 32768
+    -c 100000
